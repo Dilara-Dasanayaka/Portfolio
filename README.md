@@ -4,7 +4,7 @@ A static portfolio for GitHub Pages. The browser reads [portfolio.json](portfoli
 
 ## Fill in the portfolio
 
-The starter uses Dilara’s name and the supplied `GitHub.png` profile image. About, Work, and Skills have empty states until populated. Contact appears when you add an email address or a link.
+The portrait uses `GitHub.webp`, an optimized copy of `GitHub.png`. The browser tab icon uses `favicon.png`, a small crop of the same portrait. Contact appears when you add an email address or a link.
 
 | JSON key | What to enter |
 | --- | --- |
@@ -23,7 +23,7 @@ Here is an example to adapt. The project and skills are sample content.
   "name": "Dilara Dasanayaka",
   "intro": "Statistics portfolio",
   "portrait": {
-    "src": "GitHub.png",
+    "src": "GitHub.webp",
     "alt": "Illustrated portrait of Dilara Dasanayaka"
   },
   "about": ["Write a short introduction in Dilara’s own words."],
