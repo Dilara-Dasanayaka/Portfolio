@@ -5,7 +5,11 @@
     "src": "GitHub.png",
     "alt": "Illustrated portrait of Dilara Dasanayaka"
   },
-  "about": [],
+  "about": [
+    "I’m a fourth-year BSc Honours student in Statistics with an interest in data science, statistical analysis, and machine learning.",
+    "My projects include predicting medical insurance costs with machine learning and analyzing patterns in podcast listener engagement. These projects have given me experience applying statistical and computational methods to practical questions.",
+    "I’m developing my skills in statistical research, predictive modeling, and data visualization through coursework and hands-on projects."
+  ],
   "projects": [],
   "skills": [
     {

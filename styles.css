@@ -181,6 +181,25 @@ h1, h2, h3 {
   border-top: 0;
 }
 .profile .entry > div { padding-top: .35rem; }
+.profile .about-entry {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.15fr);
+  column-gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding-bottom: clamp(1.75rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--rule);
+}
+.profile .about-entry > div { padding-top: .2rem; }
+.about-entry p {
+  max-width: 59ch;
+  color: var(--muted);
+}
+.about-entry p:first-child:not(.empty) {
+  max-width: 48ch;
+  color: var(--ink);
+  font-size: clamp(1.1rem, 1.7vw, 1.35rem);
+  font-weight: 500;
+  line-height: 1.5;
+}
+.about-entry p + p { margin-top: 1rem; }
 .profile .skills-entry { display: block; }
 .skills-entry h2 { margin-bottom: clamp(1rem, 2.6vw, 1.85rem); }
 
