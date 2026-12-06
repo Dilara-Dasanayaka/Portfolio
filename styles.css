@@ -226,18 +226,18 @@ h1, h2, h3 {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: clamp(1rem, 2.4vw, 1.65rem);
-  border: 1px solid var(--rule);
-  border-radius: .45rem 1.75rem .45rem .45rem;
+  padding: clamp(1.3rem, 2.5vw, 1.8rem);
+  border: 0;
+  border-radius: 1.25rem;
   background: var(--paper);
 }
 .skill-icon {
   display: block;
-  width: 4.4rem;
-  height: 3.5rem;
-  margin-bottom: .95rem;
-  padding: .3rem;
-  border-radius: .35rem 1.1rem .35rem .35rem;
+  width: 3.6rem;
+  height: 3.1rem;
+  margin-bottom: 1.15rem;
+  padding: .4rem;
+  border-radius: 1rem;
   background: var(--rose-paper);
   color: var(--accent-active);
   fill: none;
@@ -246,21 +246,24 @@ h1, h2, h3 {
   stroke-linejoin: round;
   stroke-width: 1.65;
 }
-.skill-group h3 { font-size: clamp(1.75rem, 2.65vw, 2.35rem); letter-spacing: -.025em; }
+.skill-group h3 { font-size: clamp(1.7rem, 2.3vw, 2.05rem); letter-spacing: -.025em; }
 .skill-toggle { display: none; }
 .skill-details p {
   margin-top: .55rem;
   color: var(--muted);
   font-size: .875rem;
-  line-height: 1.5;
+  line-height: 1.65;
 }
 .skill-topics {
-  display: grid;
-  gap: .35rem;
-  margin-top: 1rem;
-  padding: .85rem 0 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  margin-top: 1.25rem;
+  padding: .9rem 0 0;
   border-top: 1px solid var(--rule);
-  font-size: .875rem;
+  list-style: none;
+  color: var(--muted);
+  font-size: .8rem;
   overflow-wrap: anywhere;
 }
 .skill-topics li::marker { color: var(--accent); }
@@ -280,10 +283,10 @@ h1, h2, h3 {
 }
 .skill-group-learning .skill-icon { margin: 0; background: var(--paper); }
 .skill-group-learning .skill-topics {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
   gap: .45rem 1.4rem;
   margin: 0;
-  padding: .25rem 0 .25rem 1rem;
+  padding: .25rem 0;
   border-top: 0;
 }
 .project-details { display: grid; gap: .6rem; padding-block: .8rem; border-block: 1px solid var(--rule); }
@@ -414,9 +417,9 @@ figcaption { margin-top: .55rem; }
   .skill-group:has(.skill-icon) .skill-details { padding-inline-start: 3.7rem; }
   .skill-details p { margin-top: 0; }
   .skill-group .skill-topics {
-    grid-template-columns: minmax(0, 1fr);
+    display: flex;
     margin-top: .45rem;
-    padding: .45rem 0 0 1rem;
+    padding: .45rem 0 0;
     border-top: 0;
   }
 }
