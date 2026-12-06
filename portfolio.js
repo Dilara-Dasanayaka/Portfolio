@@ -155,18 +155,52 @@ function renderProjects(projects) {
   if (items.childElementCount) document.querySelector("#work-content").replaceChildren(items);
 }
 
+// The illustrations are schematic and do not represent project data.
+const skillIllustrations = new Map([
+  ["inference", "M5 37h54M7 35c12 0 12-24 25-24s13 24 25 24M22 21v16m20-16v16M22 43h20m-20-2v4m20-4v4"],
+  ["regression", "M8 8v32h49M13 35 54 13M17 29h.1m7 3h.1m6-14h.1m10 6h.1m7-13h.1m8 7h.1"],
+  ["learning-models", "M32 11v9m-17 9v-9h34v9M27 7h10v5H27zM10 29h10v10H10zm34 0h10v10H44zM27 29h10v10H27zm5-9v9"],
+  ["time-series", "M7 10v30h50M11 33l7-3 7-13 8 15 8-7 6-13 8 10M55 22l4-4m-4 4v-6"],
+  ["visualization", "M7 10v30h51M15 39V25h8v14m8 0V14h8v25m8 0V21h8v18"],
+  ["web", "M8 11h48v30H8zM8 18h48m-43-3h.1m5 0h.1m5 0h.1m4 9-6 5 6 5m10-10 6 5-6 5m-3-12-4 15"],
+  ["study", "M32 14c-5-5-12-6-22-5v29c10-1 17 0 22 4 5-4 12-5 22-4V9c-10-1-17 0-22 5v28M16 18c4 0 7 1 10 3m-10 5c4 0 7 1 10 3m12-8c3-2 6-3 10-3m-10 11c3-2 6-3 10-3"],
+]);
+
+function makeSkillIllustration(icon) {
+  const marks = skillIllustrations.get(icon);
+  if (!marks) return null;
+  const namespace = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(namespace, "svg");
+  svg.setAttribute("class", "skill-icon");
+  svg.setAttribute("viewBox", "0 0 64 48");
+  svg.setAttribute("aria-hidden", "true");
+  svg.setAttribute("focusable", "false");
+  const path = document.createElementNS(namespace, "path");
+  path.setAttribute("d", marks);
+  svg.append(path);
+  return svg;
+}
+
 function renderSkills(groups) {
-  const items = element("ul", "", "skill-groups");
+  const cards = element("ul", "", "skill-groups");
   for (const group of list(groups)) {
     const heading = text(group?.group);
-    const tags = makeTags(group?.items);
-    if (!tags) continue;
-    const item = element("li", "", "skill-group");
-    if (heading) item.append(element("h3", heading));
-    item.append(tags);
-    items.append(item);
+    const skills = list(group?.items).map(text).filter(Boolean);
+    if (!skills.length) continue;
+    const card = element("li", "", "skill-group");
+    if (group.kind === "learning") card.classList.add("skill-group-learning");
+    const illustration = makeSkillIllustration(text(group.icon));
+    const summary = text(group.summary);
+    const topics = element("ul", "", "skill-topics");
+    topics.append(...skills.map((skill) => element("li", skill)));
+    const header = element("div", "", "skill-heading");
+    if (illustration) header.append(illustration);
+    if (heading) header.append(element("h3", heading));
+    if (summary) header.append(element("p", summary));
+    card.append(header, topics);
+    cards.append(card);
   }
-  if (items.childElementCount) document.querySelector("#skills-content").replaceChildren(items);
+  if (cards.childElementCount) document.querySelector("#skills-content").replaceChildren(cards);
 }
 
 function renderContact(contact) {

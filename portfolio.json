@@ -10,6 +10,8 @@
   "skills": [
     {
       "group": "Statistical inference foundations",
+      "icon": "inference",
+      "summary": "Drawing conclusions from samples and expressing uncertainty.",
       "items": [
         "Probability and distributions",
         "Sampling and estimation",
@@ -19,6 +21,8 @@
     },
     {
       "group": "Regression and statistical modeling",
+      "icon": "regression",
+      "summary": "Exploring relationships between variables and fitting models in R.",
       "items": [
         "Regression analysis",
         "Statistical modeling",
@@ -28,6 +32,8 @@
     },
     {
       "group": "Machine learning",
+      "icon": "learning-models",
+      "summary": "Building predictive models, including a project on medical insurance costs.",
       "items": [
         "Predictive modeling",
         "k-nearest neighbors (KNN)",
@@ -37,6 +43,8 @@
     },
     {
       "group": "Time series foundations",
+      "icon": "time-series",
+      "summary": "Recognizing patterns in data collected over time.",
       "items": [
         "Trend and seasonality",
         "Autocorrelation",
@@ -46,6 +54,8 @@
     },
     {
       "group": "Data analysis and visualization",
+      "icon": "visualization",
+      "summary": "Exploring data and presenting findings in charts and dashboards.",
       "items": [
         "Exploratory data analysis",
         "Data visualization",
@@ -55,10 +65,14 @@
     },
     {
       "group": "Web development",
+      "icon": "web",
+      "summary": "Building database-backed web applications for practical workflows.",
       "items": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
     },
     {
       "group": "Currently learning",
+      "icon": "study",
+      "kind": "learning",
       "items": [
         "Advanced machine learning",
         "Statistical research methods",

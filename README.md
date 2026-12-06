@@ -13,7 +13,7 @@ The starter uses Dilara’s name and the supplied `GitHub.png` profile image. Ab
 | `portrait` | An object with `src` and `alt`, or `null` to use initials |
 | `about` | An array of paragraphs |
 | `projects` | An array of projects with a `title` and optional `description`, `question`, `methods`, `finding`, `metrics`, `image`, `tags`, and `links` |
-| `skills` | An array of groups, each with `group` and an `items` array |
+| `skills` | An array of groups with `group`, an `items` array, and optional `summary`, `icon`, and `kind` |
 | `contact` | An object with `email` and a `links` array |
 
 Here is an example to adapt. The project and skills are sample content.
@@ -59,6 +59,8 @@ Here is an example to adapt. The project and skills are sample content.
 ```
 
 Create an `assets/` folder when you add project images. Use a square portrait. Project figures retain their original proportions so chart labels and axes stay visible. Image paths are relative to `portfolio.json`, so use `assets/project.webp` without a leading slash. A direct public HTTPS image URL also works. Keep public site files limited to the material Dilara wants to share.
+
+Skill icons support `inference`, `regression`, `learning-models`, `time-series`, `visualization`, `web`, and `study`. Set `kind` to `learning` to give a group a full-width layout for topics Dilara is currently studying.
 
 ## Preview locally
 
