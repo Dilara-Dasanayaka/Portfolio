@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Dilara Dasanayaka’s statistics portfolio.">
+  <meta name="theme-color" content="#fbf1e6">
+  <title>Dilara Dasanayaka | Statistics portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="top">
+    <div class="masthead frame">
+      <a class="brand" href="#top" data-name>Dilara Dasanayaka</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" id="contact-nav" hidden>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-band" aria-labelledby="name">
+      <div class="hero frame">
+        <div class="hero-copy">
+          <h1 id="name">Dilara <span>Dasanayaka</span></h1>
+          <p id="intro">Statistics portfolio</p>
+          <a class="button" href="#work">View projects</a>
+        </div>
+        <div class="hero-visual">
+          <div class="cover" id="cover" aria-hidden="true">
+            <span class="cover-letter cover-letter-first" id="initial-first">D</span>
+            <span class="cover-letter cover-letter-last" id="initial-last">D</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="notice frame" id="load-error" role="status" hidden>Portfolio details are temporarily unavailable. Please try refreshing the page.</p>
+    <noscript><p class="notice frame">Enable JavaScript to see the latest portfolio details.</p></noscript>
+
+    <section class="entry work frame" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Statistics projects</h2>
+      <div id="work-content"><p class="empty">Projects are coming soon.</p></div>
+    </section>
+    <div class="profile-band">
+      <div class="profile frame">
+        <section class="entry" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">About Dilara</h2>
+          <div id="about-content"><p class="empty">An introduction will be added here.</p></div>
+        </section>
+        <section class="entry" id="skills" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Skills</h2>
+          <div id="skills-content"><p class="empty">Skills will be added here.</p></div>
+        </section>
+      </div>
+    </div>
+    <section class="entry frame" id="contact" aria-labelledby="contact-heading" hidden>
+      <h2 id="contact-heading">Contact</h2>
+      <div id="contact-content"></div>
+    </section>
+  </main>
+
+  <footer class="footer frame">
+    <span data-name>Dilara Dasanayaka</span>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

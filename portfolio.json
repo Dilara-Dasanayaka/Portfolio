@@ -1,0 +1,73 @@
+{
+  "name": "Dilara Dasanayaka",
+  "intro": "Statistics portfolio",
+  "portrait": {
+    "src": "GitHub.png",
+    "alt": "Illustrated portrait of Dilara Dasanayaka"
+  },
+  "about": [],
+  "projects": [],
+  "skills": [
+    {
+      "group": "Statistical inference foundations",
+      "items": [
+        "Probability and distributions",
+        "Sampling and estimation",
+        "Confidence intervals",
+        "Hypothesis testing"
+      ]
+    },
+    {
+      "group": "Regression and statistical modeling",
+      "items": [
+        "Regression analysis",
+        "Statistical modeling",
+        "Optimization",
+        "Statistical computing in R"
+      ]
+    },
+    {
+      "group": "Machine learning",
+      "items": [
+        "Predictive modeling",
+        "k-nearest neighbors (KNN)",
+        "AdaBoost",
+        "Gradient boosting"
+      ]
+    },
+    {
+      "group": "Time series foundations",
+      "items": [
+        "Trend and seasonality",
+        "Autocorrelation",
+        "Time series decomposition",
+        "Forecasting fundamentals"
+      ]
+    },
+    {
+      "group": "Data analysis and visualization",
+      "items": [
+        "Exploratory data analysis",
+        "Data visualization",
+        "Excel",
+        "Power BI"
+      ]
+    },
+    {
+      "group": "Web development",
+      "items": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
+    },
+    {
+      "group": "Currently learning",
+      "items": [
+        "Advanced machine learning",
+        "Statistical research methods",
+        "Computational analysis"
+      ]
+    }
+  ],
+  "contact": {
+    "email": "",
+    "links": []
+  }
+}
